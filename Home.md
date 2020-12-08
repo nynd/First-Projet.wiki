@@ -6,4 +6,4 @@ Les informations contenues dans ce wiki serviront notamment aux débutants et au
   - Vérifier les bugs
  
 
-  [Microsoft] (www.microsoft.com)
+  [Microsoft] (https://www.microsoft.com)
